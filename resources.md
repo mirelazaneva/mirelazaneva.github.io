@@ -48,7 +48,7 @@ A lightly curated list of resources I've found helpful.
   <ul>
     <li><a href="https://r4ds.hadley.nz/">R for Data Science (2e)</a>. Tidyverse is an absolute essential for data viz in R.</li>
     <li><a href="https://informationisbeautiful.net/">Information is Beautiful</a>. Good for inspiration on how to make data presentation clear and appealing.</li>
-    <li><a href="https://www.reddit.com/r/dataisbeautiful/">r/dataisbeautiful</a>. A community sharing data vizualisations, good for browsing examples.</li>
+    <li><a href="https://www.reddit.com/r/dataisbeautiful/">r/dataisbeautiful</a>, <a href="https://www.dataviz-inspiration.com/">Dataviz Inspiration</a> and <a href="https://www.data-to-viz.com/">From Data to Viz</a>. Data viz galleries and tips.</li>
     <li><a href="https://lakens.github.io/statistical_inferences/">Improving Your Statistical Inferences</a>. Daniel Lakens' free online textbook on statistics for research.</li>
     <li><a href="https://github.com/rmcelreath/stat_rethinking_2024">Statistical Rethinking</a>. Richard McElreath's statistics course (youtube links).</li>
   </ul>
